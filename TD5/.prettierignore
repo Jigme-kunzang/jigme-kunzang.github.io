@@ -1,0 +1,7 @@
+INSTRUCTIONS.md
+CLAUDE.md
+docs/
+.claude/
+dist/
+coverage/
+package-lock.json
